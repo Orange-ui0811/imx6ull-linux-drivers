@@ -1,0 +1,15 @@
+.vscode/
+.tmp_versions/
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+Module.symvers
+modules.order
+*.elf
+*.dis
+*.bin
+*.imx
+*App
+.env*
